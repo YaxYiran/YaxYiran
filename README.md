@@ -1,65 +1,77 @@
-<!-- 🌌 HEADER SECTION WITH ANIMATED BANNER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hello%20World%20👋&fontSize=40&fontAlignY=35&animation=fadeIn" alt="Welcome Banner"/>
-</div>
+# Hi, I’m Mio
 
-<!-- 🎯 TYPING ANIMATION INTRO -->
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&size=30&duration=3500&pause=1000&color=FF0000&center=true&vCenter=true&width=600&lines=Web+Developer;AI+Enthusiast;Open+Source+Contributor;Creative+Problem+Solver" alt="Typing Animation"/>
-</p>
 
-<h4 align="center"> ctrl+c & ctrl+v abuser (⁠ʘ⁠ᴗ⁠ʘ⁠✿⁠)</h4>
+I'm Taskstalker, an active web developer and designer passionate about creating innovative and high-performance web applications. I have worked on multiple projects, including solo endeavors, focusing on user-friendly interfaces, creative designs, and optimized performance.
 
 ---
 
+## What I’m interested in/Learning now
+
+- Designing rules, constraints, and behaviors
+- Games and game-like systems as a way to explore complexity
+- Reducing friction instead of adding features
+- AI Integration and Robotics (Learning)
+- Useful online tools and platforms
 
 
 ---
 
+## What you’ll find here
 
-
-<!-- <div align="center">
-  
-  ![trophy](https://github-profile-trophy.vercel.app/?username=MioJoester&theme=onedark&no-frame=true&no-bg=true&column=3&margin-w=8&margin-h=8)
-</div> -->
-
-
-<div align="center">
-
-
-![GitHub Streak](https://streak-stats.vercel.app?user=MioJoester&theme=radical&hide_border=true)
-</div>
+- Small to medium personal tools
+- Eventually serious scalable projects
+- Experiments focused projects
+- Projects that evolve as my interests and standards change
+- Some abandoned or archived repos — intentionally left as learning artifacts
 
 ---
 
+## Tools & Languages I’m comfortable with
 
+- Python
+- React/ React native
+- web tech (HTML / CSS / JS)
+- Gradually going lower-level as needed
 
-      
-
-
-</div>
-
-
-
-## 🛠️ My Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,c,java,supabase,firebase,tailwind,nextjs,react,php,nodejs,svelte,github,mysql,mongodb,linux,arch,windows,android" />
-</p>
-
-<div align="center">
-
-```html
-<p>Building cool stuff with modern web & systems tech</p>
-```
-</div>
-
-
-<div align="center">
+- GitHub
+- Git
+- Cloudflare
+- Supabase/ Firebase
+- Expo
+- VS Code
   
-[![spotify-github-profile](https://spotify-github-profile.kittinanx.com/api/view?uid=31wgbx2hyxtomfbbhxdibou5lh7e&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=true)](https://github.com/kittinan/spotify-github-profile)
-  
- </div>
- 
+---
 
-<p align="center"> <a href="https://task-stalker.vercel.app"><img src="https://img.shields.io/badge/Website-121013?style=for-the-badge&logo=Vercel&logoColor=white" /></a> <a href="mailto:mananthaker2505@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a> </p>
-<!-- 🌟 FOOTER --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer&text=Thanks%20for%20visiting!&fontSize=20&fontAlignY=45" alt="Footer"/> <br> <sub>✨ Crafted with ❤️ & GitHub Magic ✨</sub> </div>
+## A note on intent
+
+My goal is to refine my skills and deliver high-quality web solutions that blend functionality with design. 
+I strive to create groundbreaking projects by combining my technical expertise with creativity.
+
+If a project exists here, it’s because it helped me understand something
+better than I did before, and it helpmed me solve a problem which I've faced.
+
+---
+
+## Things I want to build next
+
+These are ideas I’m personally interested in exploring.
+They’re not promises or roadmaps — just problems I want to spend time with.
+
+- Phase52  
+  A turn-based, single-player card game built in Java (Servlets, JSP, JDBC).
+  The focus is on the game engine and rules first, not visuals. I want to
+  treat it as a systems problem rather than a UI project.
+
+- Environmetal Divergence Meter (IoT project)  
+  An environmental data monitoring project using sensors and embedded
+  hardware. This is mainly about learning how raw sensor data flows through
+  hardware, software, and interpretation, not about building a polished product.
+
+- AI Companion with feedback pipeline (Soon)
+  
+  Self aware ai where it has self feedback to correct previous mistakes
+  during conversations using local memory storage, using Qwen 2.5B AI model
+  and machine learning, etc.
+
+I’m using these projects to explore different layers of systems:
+AI, CUDA, Machine Learning, C++, Python, Object-oriented programming concepts, etc.
